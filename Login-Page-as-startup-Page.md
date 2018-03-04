@@ -1,7 +1,7 @@
 Q. How to make the login page the startup page of the project?
 Although, it is not a good design to start with a login page, there are many ways to achieve this task.
 
-**Option 1:** Put [Authorize] before the HomeController (You may consider auther controllers also)
+**Option 1:** Put [Authorize] before the HomeController (You may consider other controllers also)
 ```C#
 [Authorize]
 public class HomeController : Controller
