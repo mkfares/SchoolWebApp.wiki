@@ -1,1 +1,1 @@
-The password and lockout policies are located in /App_Start/IdentityConfig.cs/ApplicationUserManger class
+The password and lockout policies are located in [/App_Start/IdentityConfig.cs/ApplicationUserManger](https://github.com/mkfares/SchoolWebApp/blob/master/SchoolWebApp/App_Start/IdentityConfig.cs) class
