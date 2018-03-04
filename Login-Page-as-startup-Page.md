@@ -8,7 +8,7 @@ public class HomeController : Controller
 {
 ...
 }
-```
+```C#
 
 **Option 2:** Change the default routing path in the /App_Start/RouteConfig.cs
 ```
@@ -17,3 +17,4 @@ routes.MapRoute(
                 url: "{controller}/{action}/{id}",
                 defaults: new { controller = "Account", action = "Login", id = UrlParameter.Optional }
 ```
+Option 3: Right click on the the project name in the solution explorer, the click on properties. On the web tab, enter /Account/Login in the Specific Page field
