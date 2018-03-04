@@ -1,6 +1,4 @@
-1.  Create the AutoMapperConfig.cs file in App_Start folder
-
-Copy the following code while updating the namespaces and the mappings
+1.  Create the AutoMapperConfig.cs file in App_Start folder. Copy the following code while updating the namespaces and the mappings
 ```C#
 using SchoolWebApp.Models;
 using SchoolWebApp.ViewModels;
