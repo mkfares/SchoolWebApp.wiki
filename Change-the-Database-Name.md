@@ -15,3 +15,4 @@ providerName="System.Data.SqlClient" />
   </connectionStrings>
 ```
 3. Change the Initial Catalog=MyDatabase and AttachDbFilename=MyDatabase
+4. When you start your application, a new database will be created without your data
