@@ -1,4 +1,4 @@
-The default scaffolding process creates a textbox for properties of enum type. This procedure change the textbox to dropdown list when creating a view with the scfforlding.
+The default scaffolding process creates a textbox for properties of enum type. This procedure changes the textbox to dropdownlist when creating a view with the scfforlding.
 
 1. Uder /views/Shared create a folder named **DisplayTemplates**
 2. Right click on the created folder and a view named Enum.cshtml
