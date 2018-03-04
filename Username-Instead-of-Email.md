@@ -68,4 +68,4 @@ Add the following code before the email form
 </div>
 ```
 11. Change any code you added such as view model classes, conrollers and views
-12. Test registration and login views
+12. Test registration, login, and forgotPassword views
