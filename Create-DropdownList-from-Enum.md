@@ -1,6 +1,6 @@
 The default scaffolding process creates a textbox for properties of enum type. This procedure changes the textbox to dropdownlist when creating a view with the scfforlding.
 
-1. Uder /views/Shared create a folder named **DisplayTemplates**
+1. Uder [/views/Shared](https://github.com/mkfares/SchoolWebApp/blob/master/SchoolWebApp/Views/Shared/DisplayTemplates/Enum.cshtml) create a folder named **DisplayTemplates**
 2. Right click on the created folder and a view named Enum.cshtml
 3. Remove the content of the view add the following code:
 ```C#
