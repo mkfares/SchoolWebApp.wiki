@@ -8,7 +8,7 @@ public class HomeController : Controller
 {
 ...
 }
-```C#
+```
 
 **Option 2:** Change the default routing path in the /App_Start/RouteConfig.cs
 ```C#
