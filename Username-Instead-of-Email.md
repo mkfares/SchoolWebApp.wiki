@@ -44,5 +44,5 @@ Add a new div for UserName before the Email div (Copy paste the Email div)
     </div>
 </div>
 ```
-7. Change any code you added such as the view model classes, conrollers and views
+7. Change any code you added such as view model classes, conrollers and views
 8. Test registration and login views
