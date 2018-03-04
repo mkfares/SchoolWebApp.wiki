@@ -1,4 +1,4 @@
-1. Create the AutoMapperConfig.cs file in App_Start folder
+1.  Create the AutoMapperConfig.cs file in App_Start folder
 
 Copy the following code while updating the namespaces and the mappings
 ```C#
@@ -24,7 +24,7 @@ namespace SchoolWebApp.App_Start
     }
 }
 ```
-2. In the Global.asax file, add the following code at the end of the method Application_Start()
+2.  In the Global.asax file, add the following code at the end of the method Application_Start()
 ```C#
 // Register AutoMapper when the app starts
 AutoMapperConfig.RegisterMappings();
