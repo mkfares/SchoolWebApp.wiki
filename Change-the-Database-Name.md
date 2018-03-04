@@ -1,5 +1,5 @@
 Q. How can I change the name of the database?
-1. Get the name of the connection string in the ApplicationDbContext constructor located in the /Models/IdentityModels.cs file
+1. Get the name of the connection string from the ApplicationDbContext constructor located in the /Models/IdentityModels.cs file
 ```C#
 public ApplicationDbContext()
             : base("DefaultConnection")
