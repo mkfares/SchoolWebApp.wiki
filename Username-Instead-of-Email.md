@@ -1,4 +1,4 @@
-# How to login with username instead of email address?
+# How to login with UserName instead of Email address?
 
 1. In /Models/AccountViewModels/LoginViewModel class
 Comment the following code
