@@ -20,6 +20,6 @@ In this wiki you will find answers to some questions when implementing your proj
 
 [Login Page as Startup Page](https://github.com/mkfares/SchoolWebApp/wiki/Login-Page-as-Startup-Page)
 
-[Start Database with Sample Data (Database-Seed)](https://github.com/mkfares/SchoolWebApp/wiki/Start-Database-with-Sample-Data-(Database-Seed))
+[Start Database with Sample Data - Database Seeding](https://github.com/mkfares/SchoolWebApp/wiki/Start-Database-with-Sample-Data-(Database-Seed))
 
 [Username Instead of Email](https://github.com/mkfares/SchoolWebApp/wiki/Username-Instead-of-Email)
