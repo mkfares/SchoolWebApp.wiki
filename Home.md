@@ -1,4 +1,4 @@
-In this wiki you will find answers to some questions during the implementation of your project
+In this wiki you will find answers to some questions when implementing your project
 
 ### Table of content:
 
