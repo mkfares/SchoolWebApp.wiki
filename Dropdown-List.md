@@ -17,3 +17,5 @@ ViewBag.DepartmentId = new SelectList(db.Departments, "Id", "Name");
 ```
 
 3. The first parameter of the Html.DropDownList("DepartmentId", ...) has to have the same name as the ViewBag.DeprtmentId. In addition, your view model should contain the property DepartmentId.
+
+4. Example: Check the [Faculty Controller in the the Create and Edit actions](https://github.com/mkfares/SchoolWebApp/blob/3ffa82afdd0a647b296f4202a8c18fd2a6e4ccb7/SchoolWebApp/Controllers/FacultyController.cs#L116). The Faculty is using the Department DropDownList. See the Faculty create and edit views
