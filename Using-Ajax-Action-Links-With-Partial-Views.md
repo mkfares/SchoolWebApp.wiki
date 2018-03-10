@@ -31,7 +31,9 @@ Example: /Views/Department/Index.cshtml
 ...
 <div id="FacultyList"></div>
 ```
+
 5. Implement the action method that returns the partial view
+
 /Controllers/DepartmentController.cs/ListFacultiesPartial()
 ```C#
 // GET: /Department/ListFaculties/5
