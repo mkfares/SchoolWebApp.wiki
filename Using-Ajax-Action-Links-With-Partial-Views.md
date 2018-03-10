@@ -1,8 +1,7 @@
-1. Install Microsoft.JQuery.Unobtrusive.Ajax package using NuGet (if it is not already installed)
-
-Check the existance of the two files:  
-/Scripts/jquery.unobtrusive-ajax.js  
-/Scripts/jquery.validate.unobtrusive.js
+1. Install Microsoft.JQuery.Unobtrusive.Ajax package using NuGet (if it is not already installed)\
+Check the existance of the two files:\
+/Scripts/jquery.unobtrusive-ajax.js\
+/Scripts/jquery.validate.unobtrusive.js\
 
 2. Add the jquery unobtrusive files to the script bundle  
 Modify the code in /Add_Start/BundleConfig.cs as follows:\
