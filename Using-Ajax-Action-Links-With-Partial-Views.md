@@ -5,7 +5,8 @@ Check the existance of the two files:
 /Scripts/jquery.validate.unobtrusive.js
 
 2. Add the jquery unobtrusive files to the script bundle  
-Modify the code in /Add_Start/BundleConfig.cs as follows:
+Modify the code in /Add_Start/BundleConfig.cs as follows:\
+Note: The jquery.unobtrusive-ajax is dependent on jquery, so it has to add after jquery.\
 ```C#
 bundles.Add(new ScriptBundle("~/bundles/jquery").Include(
     "~/Scripts/jquery-{version}.js",
