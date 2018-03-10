@@ -24,7 +24,7 @@ bundles.Add(new ScriptBundle("~/bundles/jqueryval").Include(
   <add key="UnobtrusiveJavaScriptEnabled" value="true" />
 </appSettings>
 ```
-4. Change the view to include the Ajax link and the container <div>
+4. Change the view to include the Ajax link and the div container
 Example: /Views/Department/Index.cshtml
 ```C#
 @Ajax.ActionLink("Faculties", "ListFaculties", new { id = item.Id }, new AjaxOptions { UpdateTargetId = "FacultyList", HttpMethod = "GET", InsertionMode = InsertionMode.Replace })
