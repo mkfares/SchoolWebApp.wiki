@@ -2,11 +2,13 @@
 
 Check the existance of the two files:
 /Scripts/jquery.unobtrusive-ajax.js
+
 /Scripts/jquery.validate.unobtrusive.js
 
 2. Add the jquery unobtrusive files to the script bundle
 
 Modify the code in /Add_Start/BundleConfig.cs as follows:
+
 ```C#
 bundles.Add(new ScriptBundle("~/bundles/jquery").Include(
     "~/Scripts/jquery-{version}.js",
@@ -30,6 +32,7 @@ bundles.Add(new ScriptBundle("~/bundles/jqueryval").Include(
 4. Change the target view to include the Ajax link and the div container
 
 /Views/Department/Index.cshtml
+
 ```C#
 @Ajax.ActionLink("Faculties", "ListFaculties", new { id = item.Id }, new AjaxOptions { UpdateTargetId = "FacultyList", HttpMethod = "GET", InsertionMode = InsertionMode.Replace })
 ...
@@ -39,6 +42,7 @@ bundles.Add(new ScriptBundle("~/bundles/jqueryval").Include(
 5. Implement the action method that returns the partial view
 
 /Controllers/DepartmentController.cs/ListFacultiesPartial()
+
 ```C#
 // GET: /Department/ListFaculties/5
 public PartialViewResult ListFacultiesPartial(int id)
@@ -65,7 +69,9 @@ public PartialViewResult ListFacultiesPartial(int id)
 6. Add the partial view
 
 Note: By conventions the partial view names end with Partial
+
 /Views/Department/ListFacultiesPartial.cshtml
+
 ```C#
 @model IEnumerable<SchoolWebApp.ViewModels.FacultyViewModel>
 @if (Model.Count() <= 0)
