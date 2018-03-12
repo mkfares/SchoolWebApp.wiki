@@ -2,10 +2,6 @@ In this wiki you will find answers to some questions when implementing your proj
 
 ### Table of content:
 
-In this wiki you will find answers to some questions when implementing your project.
-
-### Table of content:
-
 [01 Add Admin User and Role](https://github.com/mkfares/SchoolWebApp/wiki/01-Add-Admin-User-and-Role)
 
 [02 AutoMapper Configuration](https://github.com/mkfares/SchoolWebApp/wiki/02-AutoMapper-Configuration)
