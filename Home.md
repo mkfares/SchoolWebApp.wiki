@@ -2,24 +2,32 @@ In this wiki you will find answers to some questions when implementing your proj
 
 ### Table of content:
 
-[Add Admin User and Role](https://github.com/mkfares/SchoolWebApp/wiki/Add-Admin-User-and-Role)
+In this wiki you will find answers to some questions when implementing your project.
 
-[AutoMapper Configuration](https://github.com/mkfares/SchoolWebApp/wiki/AutoMapper-Configuration)
+### Table of content:
 
-[Change Password and Lockout Policies](https://github.com/mkfares/SchoolWebApp/wiki/Change-Password-and-Lockout-Policies)
+[01 Add Admin User and Role](https://github.com/mkfares/SchoolWebApp/wiki/01-Add-Admin-User-and-Role)
 
-[Change Primary Key for Identity Users](https://github.com/mkfares/SchoolWebApp/wiki/Change-Primary-Key-for-Identity-Users)
+[02 AutoMapper Configuration](https://github.com/mkfares/SchoolWebApp/wiki/02-AutoMapper-Configuration)
 
-[Change the Database Name](https://github.com/mkfares/SchoolWebApp/wiki/Change-the-Database-Name)
+[03 Change Password and Lockout Policies](https://github.com/mkfares/SchoolWebApp/wiki/03-Change-Password-and-Lockout-Policies)
 
-[Create DropdownList from Enum](https://github.com/mkfares/SchoolWebApp/wiki/Create-DropdownList-from-Enum)
+[04 Change Primary Key for Identity Users](https://github.com/mkfares/SchoolWebApp/wiki/04-Change-Primary-Key-for-Identity-Users)
 
-[Dropdown List](https://github.com/mkfares/SchoolWebApp/wiki/Dropdown-List)
+[05 Change the Database Name](https://github.com/mkfares/SchoolWebApp/wiki/05-Change-the-Database-Name)
 
-[Limit Controller Access to Certain Roles](https://github.com/mkfares/SchoolWebApp/wiki/Limit-Controller-Access-to-Certain-Roles)
+[06 Create DropdownList from Enum](https://github.com/mkfares/SchoolWebApp/wiki/06-Create-DropdownList-from-Enum)
 
-[Login Page as Startup Page](https://github.com/mkfares/SchoolWebApp/wiki/Login-Page-as-Startup-Page)
+[07 Dropdown List](https://github.com/mkfares/SchoolWebApp/wiki/07-Dropdown-List)
 
-[Start Database with Sample Data - Database Seeding](https://github.com/mkfares/SchoolWebApp/wiki/Start-Database-with-Sample-Data-(Database-Seed))
+[08 Limit Controller Access to Certain Roles](https://github.com/mkfares/SchoolWebApp/wiki/08-Limit-Controller-Access-to-Certain-Roles)
 
-[Username Instead of Email](https://github.com/mkfares/SchoolWebApp/wiki/Username-Instead-of-Email)
+[09 Login Page as Startup Page](https://github.com/mkfares/SchoolWebApp/wiki/09-Login-Page-as-Startup-Page)
+
+[10 Start Database with Sample Data - Database Seeding](https://github.com/mkfares/SchoolWebApp/wiki/10-Start-Database-with-Sample-Data-(Database-Seed))
+
+[11 Username Instead of Email](https://github.com/mkfares/11-SchoolWebApp/wiki/Username-Instead-of-Email)
+
+[12 Using Ajax Action Links With Partial Views](https://github.com/mkfares/SchoolWebApp/wiki/12-Using-Ajax-Action-Links-With-Partial-Views/_edit)
+
+[13 DataTable Pagination Ordering and Searching a List](https://github.com/mkfares/SchoolWebApp/wiki/13-DataTable-Pagination-Ordering-and-Searching-a-List)
