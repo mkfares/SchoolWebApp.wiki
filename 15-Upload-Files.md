@@ -1,11 +1,9 @@
 This page demonstrates how to upload files to your application, store them in a folder under your app, and save the file path in the database.
 
-1. Create a folder in the content directory where the files are to be saved/uploaded
-
+1. Create a folder in the content directory where the files are to be saved/uploaded\
 /Content/Uploads
 
-2. The domain class should have a property where to store the path to the uploaded file
-
+2. The domain class should have a property where to store the path to the uploaded file\
 Example: /Models/Course.cs
 ```C#
 public class Course
@@ -14,8 +12,7 @@ public class Course
     public string OutlineFilePath { get; set; }
 }
 ```
-3. Create the view model class with the properties
-
+3. Create the view model class with the properties\
 Example: /ViewModels/CourseViewModel.cs
 ```C#
 public class CourseViewModel
@@ -28,7 +25,7 @@ public class CourseViewModel
     public string OutlineFilePath { get; set; }
 }
 ```
-4. Implement the controller action that receives the uploaded file and save the file in the application folder.
+4. Implement the controller action that receives the uploaded file and save the file in the application folder.\
 Example: See Create action in /Controllers/CourseController.cs
 ```C#
 // POST: Course/Create
@@ -92,7 +89,7 @@ public ActionResult Create(CourseViewModel model)
     }
 }
 ```
-5. Create a view with the appropriate parameters of the Html.BeginForm(...) and an input tag of type file.
+5. Create a view with the appropriate parameters of the Html.BeginForm(...) and an input tag of type file.\
 Example: /Views/Course/Create.cshtml
 ```C#
 @model SchoolWebApp.ViewModels.CourseViewModel
@@ -155,7 +152,7 @@ Example: /Views/Course/Create.cshtml
     @Scripts.Render("~/bundles/jqueryval")
 }
 ```
-6. Check the uploaded
+6. Check the uploaded\
 The files are stored in the folder /Content/Uploads. To see these files, right-click on this folder in the Solution Explorer (Visual Studio) and select "Open Folder in File Explorer".
 
 The paths to these files are stored in the Course table. To see them, select view data in SQL Object Explorer.
