@@ -41,7 +41,7 @@ public ActionResult Details(int? id)
 ```
 4. Create the view that displays the link.\
 Example: /Views/Course/Details.cshtml\
-See the last <dd></dd> tag and the usage of @Url.Content()
+See the last dd tag and the usage of @Url.Content()
 ```C#
 <dd>
     @Html.DisplayFor(model => model.Outline)
