@@ -31,3 +31,5 @@ In this wiki you will find answers to some questions when implementing your proj
 [14 TextArea and Resize Handle](https://github.com/mkfares/SchoolWebApp/wiki/14-TextArea-and-Resize-Handle)
 
 [15 Upload Files](https://github.com/mkfares/SchoolWebApp/wiki/15-Upload-Files)
+
+[16 Link to Uploaded Files](https://github.com/mkfares/SchoolWebApp/wiki/16-Link-to-Uploaded-Files)
