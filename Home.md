@@ -27,4 +27,5 @@ In this wiki you will find answers to some questions when implementing your proj
 [12 Using Ajax Action Links With Partial Views](https://github.com/mkfares/SchoolWebApp/wiki/12-Using-Ajax-Action-Links-With-Partial-Views/_edit)
 
 [13 DataTable Pagination Ordering and Searching a List](https://github.com/mkfares/SchoolWebApp/wiki/13-DataTable-Pagination-Ordering-and-Searching-a-List)
+
 [14 TextArea and Resize Handle](https://github.com/mkfares/SchoolWebApp/wiki/14-TextArea-and-Resize-Handle)
