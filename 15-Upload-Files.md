@@ -154,6 +154,7 @@ Example: /Views/Course/Create.cshtml
 ```
 6. Check the uploaded\
 The files are stored in the folder /Content/Uploads. To see these files, right-click on this folder in the Solution Explorer (Visual Studio) and select "Open Folder in File Explorer".\
+\
 The paths to these files are stored in the Course table. To see them, select view data in SQL Object Explorer.
 
 7. To test this feature go to /Course/Create
