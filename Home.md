@@ -24,7 +24,7 @@ In this wiki you will find answers to some questions during the implementation o
 
 [11 Username Instead of Email](https://github.com/mkfares/11-SchoolWebApp/wiki/Username-Instead-of-Email)
 
-[12 Using Ajax Action Links With Partial Views](https://github.com/mkfares/SchoolWebApp/wiki/12-Using-Ajax-Action-Links-With-Partial-Views/_edit)
+[12 Using Ajax Action Links With Partial Views](https://github.com/mkfares/SchoolWebApp/wiki/12-Using-Ajax-Action-Links-With-Partial-Views)
 
 [13 DataTable Pagination Ordering and Searching a List](https://github.com/mkfares/SchoolWebApp/wiki/13-DataTable-Pagination-Ordering-and-Searching-a-List)
 
