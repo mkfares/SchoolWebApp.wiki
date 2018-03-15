@@ -29,3 +29,5 @@ In this wiki you will find answers to some questions when implementing your proj
 [13 DataTable Pagination Ordering and Searching a List](https://github.com/mkfares/SchoolWebApp/wiki/13-DataTable-Pagination-Ordering-and-Searching-a-List)
 
 [14 TextArea and Resize Handle](https://github.com/mkfares/SchoolWebApp/wiki/14-TextArea-and-Resize-Handle)
+
+[15 Upload Files](https://github.com/mkfares/SchoolWebApp/wiki/15-Upload-Files)
