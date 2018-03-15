@@ -37,3 +37,6 @@ In this wiki you will find answers to some questions during the implementation o
 [17 ViewBag and ViewData](https://github.com/mkfares/SchoolWebApp/wiki/17-ViewBag-and-ViewData)
 
 [18 Web API Tutorials](https://github.com/mkfares/SchoolWebApp/wiki/18-Web-API-Tutorials)
+
+[19 Date Picker](https://github.com/mkfares/SchoolWebApp/wiki/19-Date-Picker)
+
