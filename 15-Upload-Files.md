@@ -1,6 +1,7 @@
 This page demonstrates how to upload files to your application, store them in a folder under your app, and save the file path in the database.
 
 1. Create a folder in the content directory where the files are to be saved/uploaded
+
 /Content/Uploads
 
 2. The domain class should have a property where to store the path to the uploaded file
