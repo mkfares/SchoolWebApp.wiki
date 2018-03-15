@@ -1,4 +1,4 @@
-This procedure shows how to link to an uploaded files in a view.
+This procedure shows how to link to an uploaded file in a view.
 
 1. The files should be saved on a folder in your application (see Upload files procedure) and the paths to these file should be stored in the database.
 
