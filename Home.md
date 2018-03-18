@@ -22,7 +22,7 @@ In this wiki you will find answers to some questions during the implementation o
 
 [10 Start Database with Sample Data - Database Seeding](https://github.com/mkfares/SchoolWebApp/wiki/10-Start-Database-with-Sample-Data-(Database-Seed))
 
-[11 Username Instead of Email](https://github.com/mkfares/11-SchoolWebApp/wiki/Username-Instead-of-Email)
+[11 Username Instead of Email](https://github.com/mkfares/SchoolWebApp/wiki/11-Username-Instead-of-Email)
 
 [12 Using Ajax Action Links With Partial Views](https://github.com/mkfares/SchoolWebApp/wiki/12-Using-Ajax-Action-Links-With-Partial-Views)
 
