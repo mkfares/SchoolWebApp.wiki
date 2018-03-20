@@ -40,3 +40,13 @@ else
     @Html.DisplayTextFor(model => model)
 }
 ```
+4. Add the code in your view for the property with enum type.
+```C#
+        <div class="form-group">
+            @Html.LabelFor(model => model.Level, htmlAttributes: new { @class = "control-label col-md-2" })
+            <div class="col-md-10">
+                @Html.EnumDropDownListFor(model => model.Level, htmlAttributes: new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.Level, "", new { @class = "text-danger" })
+            </div>
+</div>
+```
