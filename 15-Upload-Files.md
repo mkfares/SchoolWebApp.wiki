@@ -38,7 +38,7 @@ Example: /Views/Course/Create.cshtml
    </div>
 </div>
 ```
-The first parameter of the @Html.TextBox (i.e. Outline) has to match the property name in your view model (i.e. CourseViewModel)
+The first parameter of the @Html.TextBox (i.e. Outline) has to match the property name in your view model (i.e. CourseViewModel)\
 6. Check the uploaded\
 The files are stored in the folder /Content/Uploads. To see these files, right-click on this folder in the Solution Explorer (Visual Studio) and select "Open Folder in File Explorer".\
 \
