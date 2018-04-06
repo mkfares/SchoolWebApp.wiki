@@ -1,4 +1,4 @@
-1. Before you start this procedure, build you application
+1. Before you start this procedure, build your application
  
 2. Create the model you want to expose through the API
 
