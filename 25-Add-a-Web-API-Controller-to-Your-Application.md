@@ -20,17 +20,17 @@ public class DepartmentApiModel
 
 6. When the scaffolding is complete, a readme.txt file is displayed in Visual Studio (Not Always!)
 
-a. Add the following namespaces to the file Global.asax
+..a. Add the following namespaces to the file Global.asax
 
 using System.Web.Http;
 using System.Web.Routing; // Already there!
 
-b. Add the following lines to the beginning of the Application_Start method in Global.asax.cs file
+..b. Add the following lines to the beginning of the Application_Start method in Global.asax.cs file
 
 // Register Web API service
 GlobalConfiguration.Configure(WebApiConfig.Register);
 
-c. Add the following lines at the end of Application_Start method in Global.asax.cs file
+..c. Add the following lines at the end of Application_Start method in Global.asax.cs file
 ```C#
 // Serialize data to JSAON in API Controllers 
 GlobalConfiguration.Configuration.Formatters.JsonFormatter.SerializerSettings
