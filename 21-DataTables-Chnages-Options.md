@@ -40,5 +40,4 @@ $('#example').dataTable( {
 6. Example:
 Check the view /Views/Employee/Index.cshtml
 
-7. References
-[DataTables Examples](https://datatables.net/examples/index)
+7. References:[DataTables Examples](https://datatables.net/examples/index)
