@@ -18,19 +18,19 @@ public class DepartmentApiModel
 
 5. Specify the controller name. Example: DepartmentApiController
 
-5. When the scaffolding is complete, a readme.txt file is displayed in Visual Studio (Not Always!)
+6. When the scaffolding is complete, a readme.txt file is displayed in Visual Studio (Not Always!)
 
-5.a. Add the following namespaces to the file Global.asax
+a. Add the following namespaces to the file Global.asax
 
 using System.Web.Http;
 using System.Web.Routing; // Already there!
 
-5.b. Add the following lines to the beginning of the Application_Start method in Global.asax.cs file
+b. Add the following lines to the beginning of the Application_Start method in Global.asax.cs file
 
 // Register Web API service
 GlobalConfiguration.Configure(WebApiConfig.Register);
 
-5.c Add the following lines at the end of Application_Start method in Global.asax.cs file
+c. Add the following lines at the end of Application_Start method in Global.asax.cs file
 ```C#
 // Serialize data to JSAON in API Controllers 
 GlobalConfiguration.Configuration.Formatters.JsonFormatter.SerializerSettings
@@ -38,11 +38,11 @@ GlobalConfiguration.Configuration.Formatters.JsonFormatter.SerializerSettings
 GlobalConfiguration.Configuration.Formatters
    .Remove(GlobalConfiguration.Configuration.Formatters.XmlFormatter);
 ```
-6. Inspect the actions created in the API controller in the controllers folder.
+7. Inspect the actions created in the API controller in the controllers folder.
 
 Example: /Controllers/DepartmentApiController
 
-7. Test your API Controller
+8. Test your API Controller
 
 To test your API, you may use the browser or Postman(Preferable)
 
