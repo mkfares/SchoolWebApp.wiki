@@ -43,3 +43,5 @@ In this wiki you will find answers to some questions during the implementation o
 [20 Get Fullname from Firstname and Lastname](https://github.com/mkfares/SchoolWebApp/wiki/20-Get-Full-Name-from-FirstName-and-LastName)
 
 [21 DataTables Change Options](https://github.com/mkfares/SchoolWebApp/wiki/21-DataTables-Change-Options)
+
+[22 Group Input Fields with Field sets](https://github.com/mkfares/SchoolWebApp/wiki/22-Group-Input-Fields-with-Field-sets)
