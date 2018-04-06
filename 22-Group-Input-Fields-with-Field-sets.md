@@ -1,4 +1,4 @@
-Fields sets tags allow grouping of related inputs fields.
+Fields sets tags that allow grouping of related inputs fields.
 
 1. Enclose related inputs into a fieldset HTML tag and add at the beginning a legend tag. Note that CSS classes are added to the fieldset and legend tags.
 ```HTML 
