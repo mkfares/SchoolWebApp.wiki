@@ -1,4 +1,4 @@
-In this procedure, you will add charts in your application using Chart.js library.
+In this procedure, you will add charts in your application using [Chart.js](https://www.chartjs.org/) library.
 
 1. Install the Chart.js library scripts
 
