@@ -2,32 +2,34 @@ To validate or check the data that is in a view model, you may add your logic/co
 
 You may also display messages to the user about the issue.
 
+Example: /Controllers/DepartmentController.cs/Create() method
+
 ```C#
 [HttpPost]
-        [ValidateAntiForgeryToken]
-        public ActionResult Create(DepartmentViewModel model)
+[ValidateAntiForgeryToken]
+public ActionResult Create(DepartmentViewModel model)
+{
+    if (ModelState.IsValid)
+    {
+        // Example on how to check the data in the view model
+        if (model.CreationDate < DateTime.Today.AddDays(-2))
         {
-            if (ModelState.IsValid)
-            {
-                // Example on how to check the data in the view model
-                if (model.CreationDate < DateTime.Today.AddDays(-2))
-                {
-                    // The message will be displayed in @Html.ValidationMessageFor(m => m.CreationDate)
-                    ModelState.AddModelError("CreationDate", "The creation date should not be older than two days");
+            // The message will be displayed in @Html.ValidationMessageFor(m => m.CreationDate)
+            ModelState.AddModelError("CreationDate", "The creation date should not be older than two days");
 
-                    // The message will be displayed in @Html.ValidationSummary()
-                    ModelState.AddModelError(String.Empty, "Issue with the creation date");
+            // The message will be displayed in @Html.ValidationSummary()
+            ModelState.AddModelError(String.Empty, "Issue with the creation date");
 
-                    // Return the model with the entered dato to be corrected
-                    return View(model);
-                }
-                Department department = Mapper.Map<DepartmentViewModel, Department>(model);
-
-                db.Departments.Add(department);
-                db.SaveChanges();
-                return RedirectToAction("Index");
-            }
-
+            // Return the model with the entered dato to be corrected
             return View(model);
         }
+        Department department = Mapper.Map<DepartmentViewModel, Department>(model);
+
+        db.Departments.Add(department);
+        db.SaveChanges();
+        return RedirectToAction("Index");
+    }
+
+    return View(model);
+}       
 ```
