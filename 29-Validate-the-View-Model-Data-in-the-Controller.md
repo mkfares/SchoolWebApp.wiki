@@ -20,7 +20,7 @@ public ActionResult Create(DepartmentViewModel model)
             // The message will be displayed in @Html.ValidationSummary()
             ModelState.AddModelError(String.Empty, "Issue with the creation date");
 
-            // Return the model with the entered dato to be corrected
+            // Return the model with the entered data to be corrected
             return View(model);
         }
         Department department = Mapper.Map<DepartmentViewModel, Department>(model);
