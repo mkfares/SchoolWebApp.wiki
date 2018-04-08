@@ -55,3 +55,5 @@ In this wiki you will find answers to some questions during the implementation o
 [26 Add Badges Using Partial Views](https://github.com/mkfares/SchoolWebApp/wiki/26-Add-Badges-using-Partial-Views)
 
 [27 Create Charts Using Chart.js](https://github.com/mkfares/SchoolWebApp/wiki/27-Create-Charts-Using-Chart.js)
+
+[28 Working With DateTime Data Type](https://github.com/mkfares/SchoolWebApp/wiki/28-Working-With-DateTime-Data-Type)
