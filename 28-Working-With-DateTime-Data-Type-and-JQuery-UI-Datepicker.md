@@ -50,3 +50,4 @@ Check documentation of datepicker
 
 [Datepicker Options](http://api.jqueryui.com/datepicker/)
 
+6. To test this feature, go to /Department/Create or /Department/Edit
