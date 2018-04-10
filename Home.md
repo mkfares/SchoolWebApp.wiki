@@ -59,3 +59,5 @@ In this wiki you will find answers to some questions during the implementation o
 [29 Validate the View Model Data in the Controller](https://github.com/mkfares/SchoolWebApp/wiki/29-Validate-the-View-Model-Data-in-the-Controller)
 
 [30 Create Printable Reports With Query Media](https://github.com/mkfares/SchoolWebApp/wiki/30-Create-Printable-Reports-with-Query-Media)
+
+[31 Examples of Feedback](https://github.com/mkfares/SchoolWebApp/wiki/31-Examples-of-Feedback)
