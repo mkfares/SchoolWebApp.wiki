@@ -38,8 +38,6 @@ In this wiki you will find answers to some questions during the implementation o
 
 [18 Web API Tutorials](https://github.com/mkfares/SchoolWebApp/wiki/18-Web-API-Tutorials)
 
-[19 Date Picker](https://github.com/mkfares/SchoolWebApp/wiki/19-Date-Picker)
-
 [20 Get Fullname from Firstname and Lastname](https://github.com/mkfares/SchoolWebApp/wiki/20-Get-Full-Name-from-FirstName-and-LastName)
 
 [21 DataTables Change Options](https://github.com/mkfares/SchoolWebApp/wiki/21-DataTables-Change-Options)
