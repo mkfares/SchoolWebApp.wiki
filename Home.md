@@ -61,3 +61,5 @@ In this wiki you will find answers to some questions during the implementation o
 [30 Create Printable Reports With Query Media](https://github.com/mkfares/SchoolWebApp/wiki/30-Create-Printable-Reports-with-Query-Media)
 
 [31 Examples of Feedback](https://github.com/mkfares/SchoolWebApp/wiki/31-Examples-of-Feedback)
+
+[32 JavaScript WYSIWYG Editors](https://github.com/mkfares/SchoolWebApp/wiki/32-JavaScript-WYSIWYG-Editor)
