@@ -1,0 +1,1 @@
+[Tips and tricks for print style sheets](https://www.smashingmagazine.com/2013/03/tips-and-tricks-for-print-style-sheets/)
