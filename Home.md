@@ -63,3 +63,5 @@ In this wiki you will find answers to some questions during the implementation o
 [31 Examples of Feedback](https://github.com/mkfares/SchoolWebApp/wiki/31-Examples-of-Feedback)
 
 [32 JavaScript WYSIWYG Editors](https://github.com/mkfares/SchoolWebApp/wiki/32-JavaScript-WYSIWYG-Editor)
+
+[33 CSS Style](https://github.com/mkfares/SchoolWebApp/wiki/33-CSS-Style)
