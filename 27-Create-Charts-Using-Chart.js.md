@@ -1,11 +1,6 @@
 In this procedure, you will add charts in your application using [Chart.js](https://www.chartjs.org/) library.
 
-1. Install the Chart.js library scripts
-
-   1. Download the Chart.bundle.min.js file from the link
-   [Chart.js](https://github.com/chartjs/Chart.js/releases/tag/v2.7.2)
-
-   2. Drag the file you downloaded and drop it into the /Scripts folder in your project.
+1. Install the Chart.js library scripts using NuGet Package Manager
 
 2. Create a controller that will include all charts of your application.
 
@@ -31,7 +26,7 @@ In this procedure, you will add charts in your application using [Chart.js](http
 
    Right-click on the action in the controller and choose "Add View" then select an empty view.
 
-   - Add the script section with a reference to Chart.bundle.min.js file
+   - Add the script section with a reference to Chart.js file
 
    - Add the canvas tags where your graphs are positioned. Use Bootstrap to arrange the canvas on the screen like a dashboard.
 
