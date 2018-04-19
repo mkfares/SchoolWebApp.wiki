@@ -65,3 +65,5 @@ In this wiki you will find answers to some questions during the implementation o
 [32 JavaScript WYSIWYG Editors](https://github.com/mkfares/SchoolWebApp/wiki/32-JavaScript-WYSIWYG-Editor)
 
 [33 CSS Style](https://github.com/mkfares/SchoolWebApp/wiki/33-CSS-Style)
+
+[34-Install XML Documentation on GitHub Pages]https://github.com/mkfares/SchoolWebApp/wiki/34-Install-XML-Documentation-on-GitHub-Pages)
