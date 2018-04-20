@@ -7,7 +7,7 @@
    /Content/DataTables which includes images and css files  
    /Script/DataTables which includes JavaScript files  
 
-3. Comment the scripts and styles tags related to datatables that were added to your index views
+3. Comment the scripts and styles tags related to datatables that were added to your index views (If they were added previously)
 ```C#
 @*
 <script type="text/javascript" src="@Url.Content("/Scripts/DataTables/jquery.dataTables.min.js")"></script>
@@ -24,6 +24,17 @@ and
     <link href="@Url.Content("/Content/DataTables/css/dataTables.bootstrap.min.css")" rel="stylesheet" />
 }
 *@
+```
+Leave the script related to the dataTable in the script section  
+```JavaScript
+@section scripts
+{
+<script type="text/javascript">
+   $(document).ready( function () {
+      $('#employeesTable').DataTable();
+    } );
+</script>
+}
 ```
 
 4. Add the following lines to the end of the RegisterBundles() method in the /App_Start/BundleConfig.cs file
