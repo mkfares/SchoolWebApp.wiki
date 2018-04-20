@@ -69,3 +69,5 @@ In this wiki you will find answers to some questions during the implementation o
 [34 Install XML Documentation on GitHub Pages](https://github.com/mkfares/SchoolWebApp/wiki/34-Install-XML-Documentation-on-GitHub-Pages)
 
 [35 Leave Space Between Buttons](https://github.com/mkfares/SchoolWebApp/wiki/35-Leave-Space-Between-Buttons)
+
+[36 DataTables scripts and styles as bundles](https://github.com/mkfares/SchoolWebApp/wiki/36-DataTables-scripts-and-styles-as-bundles)
