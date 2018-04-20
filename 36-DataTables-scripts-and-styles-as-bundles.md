@@ -110,3 +110,5 @@ and
    <table class="table table-hover table-stripe" id="reviewsTable">
    ```
    [Bootstrap table styles](https://getbootstrap.com/docs/3.3/css/#tables)
+   
+   [DataTables Examples](https://datatables.net/examples/)
