@@ -67,3 +67,5 @@ In this wiki you will find answers to some questions during the implementation o
 [33 CSS Style](https://github.com/mkfares/SchoolWebApp/wiki/33-CSS-Style)
 
 [34 Install XML Documentation on GitHub Pages](https://github.com/mkfares/SchoolWebApp/wiki/34-Install-XML-Documentation-on-GitHub-Pages)
+
+[36 Leave Space Between Buttons](https://github.com/mkfares/SchoolWebApp/wiki/36-Leave-Space-Between-Buttons)
