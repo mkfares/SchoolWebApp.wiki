@@ -1,3 +1,5 @@
+### See Procedure 36 
+
 The DataTables plugin can be used in two different modes:  
     Client-side - where filtering, paging and sorting calculations are performed on the client side.  
     Server-side - where filtering, paging and sorting calculations are performed on the server side.
