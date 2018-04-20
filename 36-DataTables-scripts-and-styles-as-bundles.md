@@ -3,6 +3,9 @@
    - Update JQuery package to the latest update
 
 2. Install DataTables package using NuGet Package Manager (skip this step if it is already installed)
+   When the installation is complete, two folders are created  
+   /Content/DataTables which includes images and css files  
+   /Script/DataTables which includes JavaScript files  
 
 3. Comment the scripts and styles tags related to datatables that were added to your index views
 ```C#
