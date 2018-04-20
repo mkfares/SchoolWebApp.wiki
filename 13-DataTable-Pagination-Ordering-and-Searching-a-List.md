@@ -62,6 +62,6 @@ Note: If you want to include the script and style files in all views of your pro
 
 5. To test this code go to http://localhost/Employee
 
-   [DataTable Documentation](https://datatables.net/examples/index) for more configuration options of the DataTables.
+   [DataTable Documentation](https://datatables.net/examples/index)
    
    [Datatable Styling Examples](https://datatables.net/examples/styling/display.html)
