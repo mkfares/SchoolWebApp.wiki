@@ -1,6 +1,6 @@
 To leave blank space between two buttons, you have multiple choices:
 
-1. Add an html space entity **&nbsp;** between them (The semicolon is part of the character entity)
+1. Add an html space entity \&nbsp; between them (The semicolon is part of the character entity)
 
    [Short list of HTML character entities](https://www.w3schools.com/html/html_entities.asp)
 
