@@ -21,4 +21,6 @@ legend.legend-border {
     border-bottom: none;
 }
 ```
+### Error: It should be legend.legend-border instead of legend.fieldset-border
+
 3. Example: /Views/Faculty/Create.cshtml
