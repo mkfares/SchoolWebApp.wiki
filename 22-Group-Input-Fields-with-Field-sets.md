@@ -15,7 +15,7 @@ fieldset.fieldset-border {
     margin: 0 0 1.5em 0;
 }
 
-legend.fieldset-border {
+legend.legend-border {
     width: inherit;
     padding: 5px 10px;
     border-bottom: none;
