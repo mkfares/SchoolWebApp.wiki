@@ -71,3 +71,5 @@ In this wiki you will find answers to some questions during the implementation o
 [35 Leave Space Between Buttons](https://github.com/mkfares/SchoolWebApp/wiki/35-Leave-Space-Between-Buttons)
 
 [36 DataTables scripts and styles as bundles](https://github.com/mkfares/SchoolWebApp/wiki/36-DataTables-scripts-and-styles-as-bundles)
+
+[37 JQuery Time Picker](https://github.com/mkfares/SchoolWebApp/wiki/37-JQuery-Time-Picker)
