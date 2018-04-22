@@ -95,7 +95,7 @@ and
 
 8. Add the id attribute to your table. This id is referenced by JQuery in the scripts section.
 ```HTML
-<table id="employeesTable" class="display" width="100%" cellspacing="0">
+<table id="employeesTable" class="table table-hover table-stripe">
 ...
 </table>
 ```
