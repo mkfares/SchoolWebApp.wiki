@@ -26,20 +26,18 @@
 
    Locate the scripts section at the end of the view, then add the code after TimePicket comment. In case the script section is missing, you may add one as follows.
 
-```C#
-@section Scripts {
-    @Scripts.Render("~/bundles/jqueryval")
+   ```C#
+   @section Scripts {
+      @Scripts.Render("~/bundles/jqueryval")
 
-    // TimePicker
-    <script type="text/javascript">
+      // TimePicker
+      <script type="text/javascript">
         $('#StartTime').timepicker({ 'step': 15, 'timeFormat': 'H:i' });
-    </script>
-}
-```
-   The #StartTime corresponds to the name of property in the EditorFor, by default it is also the id of the input.
-
-   To display the time correctly, make sure your property in the view model is decorated with annotations:
-
+      </script>
+   }
+   ```
+   The #StartTime corresponds to the name of property in the EditorFor, by default it is also the id of the input.  
+   To display the time correctly, make sure your property in the view model is decorated with annotations:  
    ```C#
    [DisplayFormat(DataFormatString = "{0:hh\\:mm}", ApplyFormatInEditMode = true)]
    [Display(Name = "Start Time")]
