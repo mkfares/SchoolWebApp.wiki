@@ -43,7 +43,7 @@
    [Display(Name = "Start Time")]
    public TimeSpan StartTime { get; set; }
    ```
-   Note the format {0:hh\\:mm}, the backslshes are used to escape the colon character.
+   Note the backslshes in the time format; they are used to escape the colon character.
 
 4. Examples of usage: See the SchoolWebApp on GitHub  
    /Department/Create  
