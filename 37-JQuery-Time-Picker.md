@@ -47,12 +47,10 @@
    ```
    Note the format {0:hh\\:mm}, the backslshes are used to escape the colon character.
 
-4. Examples of usage: See the SchoolWebApp on GitHub
-   
+4. Examples of usage: See the SchoolWebApp on GitHub  
    /Department/Create  
    /Department/Edit
 
-5. References
-
+5. References  
   [Documentation](https://github.com/jonthornton/jquery-timepicker#timepicker-plugin-for-jquery)  
   [Examples](http://jonthornton.github.io/jquery-timepicker/)
